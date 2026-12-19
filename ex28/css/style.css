@@ -1,0 +1,132 @@
+:root {
+  --color-page-bg: #f8fafc;
+  --color-surface: #ffffff;
+  --color-text: #1f2937;
+  --color-primary: #0077cc;
+  --color-pill-blue: #0084ff;
+  --color-caption-bg: rgba(0, 0, 0, 0.55);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  background-color: var(--color-page-bg);
+  color: var(--color-text);
+}
+
+.container {
+  max-width: 960px;
+}
+
+.page-title {
+  color: var(--color-primary);
+  font-size: clamp(1.8rem, 3.5vw, 2.3rem);
+}
+
+/* Carousel */
+#landmark-carousel .carousel-item img {
+  height: 360px;
+  object-fit: cover;
+}
+
+/* Hộp caption bo góc ở giữa phía dưới */
+#landmark-carousel .carousel-caption {
+  left: 50%;
+  right: auto;
+  bottom: 48px;
+  transform: translateX(-50%);
+  width: fit-content;
+  min-width: 240px;
+  padding: 10px 24px;
+  background-color: var(--color-caption-bg);
+  border-radius: 8px;
+}
+
+/* Chấm tròn indicators */
+#landmark-carousel .carousel-indicators {
+  bottom: 12px;
+  gap: 8px;
+  margin-bottom: 0;
+}
+
+#landmark-carousel .carousel-indicators button {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  border: 1px solid #ffffff;
+  background-color: transparent;
+  opacity: 0.9;
+  margin: 0;
+}
+
+#landmark-carousel .carousel-indicators button.active {
+  width: 24px;
+  border-radius: 10px;
+  background-color: #ffffff;
+}
+
+/* Nút mũi tên trắng vuông bo góc */
+.custom-control {
+  width: auto;
+  top: auto;
+  bottom: 16px;
+  opacity: 1;
+}
+
+.carousel-control-prev.custom-control {
+  left: 16px;
+}
+
+.carousel-control-next.custom-control {
+  right: 16px;
+}
+
+.control-box {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 34px;
+  height: 34px;
+  background-color: #ffffff;
+  color: #4b5563;
+  border-radius: 6px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
+}
+
+.control-box:hover {
+  background-color: #f3f4f6;
+  color: #111827;
+}
+
+/* Tabs */
+#info-tabs .nav-link {
+  color: #4b5563;
+  font-size: 0.95rem;
+  font-weight: 500;
+  padding: 0.45rem 1.1rem;
+}
+
+#info-tabs .nav-link.active {
+  background-color: var(--color-pill-blue);
+  color: #ffffff;
+}
+
+.tab-content {
+  font-size: 0.95rem;
+  border-color: #d1d5db !important;
+}
+
+@media (max-width: 600px) {
+  #landmark-carousel .carousel-item img {
+    height: 240px;
+  }
+
+  #landmark-carousel .carousel-caption {
+    bottom: 42px;
+    padding: 8px 16px;
+  }
+}
