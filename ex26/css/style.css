@@ -1,0 +1,93 @@
+:root {
+  --color-page-bg: #f8f9fa;
+  --color-surface: #ffffff;
+  --color-text: #212529;
+  --color-green: #00b050;
+  --color-green-hover: #009644;
+  --color-gray-btn: #e5e7eb;
+  --color-gray-btn-hover: #d1d5db;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  background-color: var(--color-page-bg);
+  color: var(--color-text);
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+
+.form-card {
+  max-width: 720px;
+  border: 1px solid #e5e7eb;
+  border-radius: 10px;
+  overflow: hidden;
+  background-color: var(--color-surface);
+}
+
+.bg-custom-green,
+.btn-custom-green {
+  background-color: var(--color-green) !important;
+  border-color: var(--color-green) !important;
+}
+
+.btn-custom-green:hover {
+  background-color: var(--color-green-hover) !important;
+  border-color: var(--color-green-hover) !important;
+}
+
+.btn-light-gray {
+  background-color: var(--color-gray-btn);
+  color: #1f2937;
+  border: none;
+}
+
+.btn-light-gray:hover {
+  background-color: var(--color-gray-btn-hover);
+  color: #111827;
+}
+
+.form-label {
+  font-size: 0.95rem;
+  color: #1f2937;
+  margin-bottom: 0.35rem;
+}
+
+.form-control,
+.form-select {
+  font-size: 0.95rem;
+  padding: 0.55rem 0.85rem;
+  border-color: #d1d5db;
+  border-radius: 6px;
+}
+
+.form-control::placeholder {
+  color: #9ca3af;
+}
+
+.form-check-label {
+  font-size: 0.95rem;
+  color: #374151;
+}
+
+/* Giữ nút radio và checkbox màu xanh dương giống ảnh */
+.form-check-input:checked {
+  background-color: #0d6efd;
+  border-color: #0d6efd;
+}
+
+.btn {
+  padding: 0.5rem 1.1rem;
+  font-size: 0.95rem;
+  font-weight: 500;
+  border-radius: 6px;
+}
+
+@media (max-width: 575.98px) {
+  .form-card .card-body {
+    padding: 1.5rem;
+  }
+}
